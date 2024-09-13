@@ -8,7 +8,7 @@
 
 To use Kinect or Astra, you will need to install the appropriate drivers to your computer.  They can be found on the website via this link along with instructions on how to set them up: [enAbleGames website](https://www.enablegames.com/manuals/startup-guide/)
 
-This method of control offers some of the most accurate body controls, though it requires additional hardware to use.
+This method of control offers some of the most accurate body controls, though it requires additional hardware to use. XTEST
 
 
 ## <a id = "webcam"></a> Webcam Tracking
