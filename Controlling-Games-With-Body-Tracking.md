@@ -14,7 +14,7 @@ This method of control offers some of the most accurate body controls, though it
 ## <a id = "webcam"></a> Webcam Tracking
 Webcam Tracking can be activated by pressing the “Start Webcam Tracking” button on the Body Tracking page of the enAbleGames Launcher.  Make sure your webcam is active before using this mode.
 
-![LauncherControls](https://github.com/user-attachments/assets/64818de5-2ee8-4aaa-b5d9-678f0e3dc966)
+![LauncherControls](https://github.com/user-attachments/assets/e8fbf618-6a03-460e-a083-24859791cea6)
 
 By checking the “Only Move Upper Body” option, you can reduce latency in body tracking, though you will not be able to use your legs.
 
