@@ -4,19 +4,28 @@
 - [The enableServer APP](#enableserver)
 - [Color Tracking](#color)
 
+![LauncherControls](https://github.com/user-attachments/assets/e8fbf618-6a03-460e-a083-24859791cea6)
+
 ## <a id = "kinect"></a> Kinect/Astra
 
-To use Kinect or Astra, you will need to install the appropriate drivers to your computer.  They can be found on the website via this link along with instructions on how to set them up: [enAbleGames website](https://www.enablegames.com/manuals/startup-guide/)
+To use the Kinect or Astra, you will need to install the appropriate drivers to your computer.  They can be found on the website via this link, along with instructions on how to set them up: [enAbleGames website](https://www.enablegames.com/manuals/startup-guide/)
 
-This method of control offers some of the most accurate body controls, though it requires additional hardware to use.
+Once you've installed the necessary drivers, plug in your Kinect or Astra, launch the enAbleGames Launcher, and log in to your account. The Kinect or Astra will connect automatically once you load the library screen. If the Kinect is activated, its box in the Body Tracking panel will light up orange instead of blue.
+
+Within the Body Tracking tab, there are three options for Kinect/Astra controls:
+-Smooth Controls will create in-between frames between your body poses.  This can make the player's inputs smoother.
+-Skip Frames allows you to skip every few frames, according to your setting.  This can speed up the rate of processing.
+-Switch Player can be used if the Kinect/Astra is picking up another body on the camera.
+
+The Kinect/Astra control mode offers some of the most accurate body controls, though it requires additional hardware to use and may be more taxing on your computer.
 
 
 ## <a id = "webcam"></a> Webcam Tracking
 Webcam Tracking can be activated by pressing the “Start Webcam Tracking” button on the Body Tracking page of the enAbleGames Launcher.  Make sure your webcam is active before using this mode.
 
-![LauncherControls](https://github.com/user-attachments/assets/e8fbf618-6a03-460e-a083-24859791cea6)
-
 By checking the “Only Move Upper Body” option, you can reduce latency in body tracking, though you will not be able to use your legs.
+
+If you plug your camera in to your computer after the library screen has been loaded, press the "Refresh" button at the top of the screen to load it into the cameras menu of the "Holistic Webcam Controls" panel.
 
 This method of control can be used on any piece of hardware with a camera, though it also requires a GPU card.  It may slow performance depending on the capabilities of the user’s device.
 
