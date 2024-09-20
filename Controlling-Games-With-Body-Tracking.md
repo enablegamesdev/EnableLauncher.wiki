@@ -1,4 +1,4 @@
-### There are 4 types of controls in the enAbleGames Launcher
+### There are 4 types of controls in the EnableLauncher
 - [Kinect/Astra](#kinect)
 - [Webcam Tracking](#webcam)
 - [The enableServer APP](#enableserver)
@@ -10,7 +10,7 @@
 
 To use the Kinect or Astra, you will need to install the appropriate drivers to your computer.  They can be found on the website via this link, along with instructions on how to set them up: [enAbleGames website](https://www.enablegames.com/manuals/startup-guide/)
 
-Once you've installed the necessary drivers, plug in your Kinect or Astra, launch the enAbleGames Launcher, and log in to your account. The Kinect or Astra will connect automatically once you load the library screen. If the Kinect is activated, its box in the Body Tracking panel will light up orange instead of blue.
+Once you've installed the necessary drivers, plug in your Kinect or Astra, launch the EnableLauncher, and log in to your account. The Kinect or Astra will connect automatically once you load the library screen. If the Kinect is activated, its box in the Body Tracking panel will light up orange instead of blue.
 
 Within the Body Tracking tab, there are three options for Kinect/Astra controls:
 -Smooth Controls will create in-between frames between your body poses.  This can make the player's inputs smoother.
@@ -21,7 +21,7 @@ The Kinect/Astra control mode offers some of the most accurate body controls, th
 
 
 ## <a id = "webcam"></a> Webcam Tracking
-Webcam Tracking can be activated by pressing the “Start Webcam Tracking” button on the Body Tracking page of the enAbleGames Launcher.  Make sure your webcam is active before using this mode.
+Webcam Tracking can be activated by pressing the “Start Webcam Tracking” button on the Body Tracking page of the EnableLauncher.  Make sure your webcam is active before using this mode.
 
 By checking the “Only Move Upper Body” option, you can reduce latency in body tracking, though you will not be able to use your legs.
 
