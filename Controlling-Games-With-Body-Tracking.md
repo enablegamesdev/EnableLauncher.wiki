@@ -27,8 +27,6 @@ This method requires a second device, but it may reduce latency in games since t
 
 If you have the enableServer app installed on a secondary device, you can control the Launcher remotely.  You will need to connect your secondary device to the same wifi as the device running the Launcher.
 
-![server](https://github.com/user-attachments/assets/b0fd1f62-81a1-476d-9f1c-161904809750)
-
 Connect to the Launcher from the app
 Using the button on the bottom left of enableServer, add the device and input the IP Address from the Launcher, which can be found on the right side of the Options tab.  You can also manually scan the QR code from the Launcher in the app.
 
